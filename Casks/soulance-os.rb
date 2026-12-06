@@ -1,8 +1,8 @@
 cask "soulance-os" do
-  version "0.1.63"
+  version "0.1.64"
 
-  url "https://github.com/Soulance-AI-Platform/soulance-os-releases/releases/download/soulance-v0.1.63/Soulance-OS-0.1.63-arm64.dmg"
-  sha256 "18f955c60a8c3f39f6ab0bcbb40f71c8136a58956b815babdff14355c4a0e7f6"
+  url "https://github.com/Soulance-AI-Platform/soulance-os-releases/releases/download/soulance-v0.1.64/Soulance-OS-0.1.64-arm64.dmg"
+  sha256 "a47014bc0bdf632cab8e5cd0e307218a5303656383a7715ec420a648e401d99a"
   depends_on arch: :arm64
 
   name "Soulance OS"
